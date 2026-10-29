@@ -86,3 +86,10 @@ def close():
     return {
         "continued":continued
     }
+    
+    
+@app.get("/api/health")
+def ok():
+    return {
+        "message":"GOOD"
+    }
